@@ -1,59 +1,87 @@
+```
+# Compiled and build artifacts
 *.class
+*.o
+*.obj
+*.out
+*.pyc
+__pycache__/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# Dependencies
+lib/
+libs/
+jars/
 
-# Package Files #
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.settings/
+.myeclipse/
+.mymetadata
+.springBeans
+.classpath
+.project
+.gitattributes
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+target/
+dist/
+out/
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nox/
+.coverage.*
+.cache
+.pytest_cache/
+.hypothesis/
+
+# Java specific
+*.class
 *.jar
 *.war
 *.ear
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
+.recommenders
 
-# =========================
-# Operating System Files
-# =========================
+# Web specific
+*.min.js
+*.min.css
 
-# OSX
-# =========================
-
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Icon must end with two \r
-Icon
-
-# Thumbnails
-._*
-
-# Files that might appear on external disk
-.Spotlight-V100
-.Trashes
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-
-# Windows
-# =========================
-
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
-
-# Folder config file
-Desktop.ini
-
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
-
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
+# Backup files
+*~
+\#*\#
+```
